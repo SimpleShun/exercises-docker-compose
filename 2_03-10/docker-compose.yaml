@@ -7,3 +7,8 @@ services:
     image: simpleshun/bend
     ports:
       - 8080:8080
+    restart: unless-stopped
+    environment:
+      - REDIS_HOST=redis
+  redis:
+    image: redis
