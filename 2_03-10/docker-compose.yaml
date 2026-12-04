@@ -1,9 +1,9 @@
 services:
   frontend:
-    image: frontend:latest
+    image: simpleshun/fend
     ports:
       - 5001:5001
   backend:
-    image: backend:latest
+    image: simpleshun/bend
     ports:
       - 8080:8080
