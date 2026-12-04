@@ -1,15 +1,14 @@
 services:
   frontend:
-    # image: simpleshun/fend
-    image: frontend
-    ports:
-      - 5001:5001
+    image: simpleshun/fend
+    # ports:
+    #   - 5001:5001
     environment:
       - REACT_APP_BACKEND_URL=http://localhost:8080/api
   backend:
-    image: backend
-    ports:
-      - 8080:8080
+    image: simpleshun/bend
+    # ports:
+    #   - 8080:8080
     restart: unless-stopped
     environment:
       - REDIS_HOST=redis
